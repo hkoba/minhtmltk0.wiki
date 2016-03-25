@@ -2,6 +2,8 @@
 
 minhtmltk0 - A local html viwer demo of [tkhtml (tkhtml3)](http://tkhtml.tcl.tk/tkhtml.html).
 
+[>>日本語](Home_ja)
+
 ## SYNOPSIS
 
 You can use this by sourcing it from Tcl like following:
